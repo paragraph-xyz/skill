@@ -22,7 +22,7 @@ Paragraph keeps hosting the blog. The company's website forwards one path (usual
 
 The user does this in Paragraph (it needs a paid plan):
 
-1. Open **Connectors → Channels**, then the **Paragraph-hosted website** page from the **Website** card.
+1. Open **Connectors → Publishing**, then the **Paragraph-hosted website** page from the **Website** card.
 2. In the **Custom domain or path** card, enter the blog's address, like `acme.com/blog`, and choose **Add**.
 3. Add the TXT record Paragraph shows at the domain's DNS provider, then refresh the verification status.
 
